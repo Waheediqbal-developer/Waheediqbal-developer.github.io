@@ -119,9 +119,10 @@
       </article>
 
       <article class="project cv">
-        <h3>Dental X-ray tooth segmentation <span class="status">Building now</span></h3>
-        <p>Instance segmentation of teeth in panoramic X-rays. I'm comparing YOLO segmentation, Mask R-CNN and transformer-based models, with a public demo and model card to follow.</p>
-        <p class="stack">PyTorch, YOLO, Mask R-CNN, OpenCV</p>
+        <h3>Tooth segmentation and numbering on dental X-rays</h3>
+        <p>Finds, outlines and numbers every tooth (FDI 11-48) in panoramic radiographs. Compared YOLO26s, YOLO26m and YOLO11m on 598 images: the small model finds 98% of teeth with 0.94 mask mAP@50 and numbers 89.5% correctly, with no left-right errors. Exported to ONNX and runs fully in the browser.</p>
+        <p class="stack">PyTorch, Ultralytics YOLO26, ONNX Runtime Web, OpenCV, Hungarian-matched evaluation</p>
+        <p class="links"><a href="https://github.com/Waheediqbal-developer/dental-xray-segmentation">Code</a> <a href="https://waheediqbal-developer.github.io/dental-xray-segmentation/">Live demo</a> <a href="https://huggingface.co/Waheed007/dental-teeth-yolo26s-seg">Model</a></p>
       </article>
 
       <article class="project data">

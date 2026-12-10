@@ -118,6 +118,13 @@
         <p class="links"><a href="https://github.com/Waheediqbal-developer/paperlens">Code</a> <a href="https://paperlens-delta.vercel.app">Live demo</a></p>
       </article>
 
+      <article class="project llm">
+        <h3>Payroll agent: verify hours, pay with approval</h3>
+        <p>An AI agent built for my own month-end payroll. It reads the client's approval reports from its own inbox, checks every employee's task log against them (including shared accounts), explains each difference down to the sheet row, and prepares PDF invoices and payment emails that only go out after I approve. It found all 14 known problems in the demo data and caught 98% of 350 injected mistakes.</p>
+        <p class="stack">Tool-calling agent (Groq/Gemini), FastAPI, openpyxl, IMAP/SMTP, fpdf2, pytest, GitHub Actions, Vercel</p>
+        <p class="links"><a href="https://github.com/Waheediqbal-developer/payroll-agent">Code</a> <a href="https://payroll-agent-phi.vercel.app">Live demo</a></p>
+      </article>
+
       <article class="project cv">
         <h3>Tooth segmentation and numbering on dental X-rays</h3>
         <p>Finds, outlines and numbers every tooth (FDI 11-48) in panoramic radiographs. Compared YOLO26s, YOLO26m and YOLO11m on 598 images: the small model finds 98% of teeth with 0.94 mask mAP@50 and numbers 89.5% correctly, with no left-right errors. Exported to ONNX and runs fully in the browser.</p>
